@@ -1,0 +1,4 @@
+supplier_id,supplier_name,contact_information,lead_time_days,is_demo
+2,Apex Healthcare Supply,+91-90000-20202 | orders@apexhealth-demo.example,7,True
+1,MedLine Pharma Distributors,+91-90000-10101 | supply@medline-demo.example,4,True
+3,Surya Generic Wholesalers,+91-90000-30303 | desk@suryageneric-demo.example,10,True

@@ -1,0 +1,16 @@
+medicine_id,medicine_code,medicine_name,category,unit,minimum_stock_level,default_lead_time_days,created_at,is_demo
+4,MED-004,Amlodipine 5mg,Antihypertensives,Strips,30.0,6,2026-12-04 17:14:06.040553,True
+2,MED-002,Amoxicillin 500mg,Antibiotics,Strips,25.0,5,2026-12-04 17:14:06.035039,True
+5,MED-005,Azithromycin 500mg,Antibiotics,Strips,20.0,7,2026-12-04 17:14:06.043650,True
+15,MED-015,Calcium + D3 Tablets,Vitamins & Supplements,Strips,15.0,6,2026-12-04 17:14:06.069755,True
+6,MED-006,Cetirizine 10mg,Antihistamines,Strips,25.0,4,2026-12-04 17:14:06.046644,True
+8,MED-008,Cough Relief Syrup 100ml,Respiratory,Bottles,20.0,6,2026-12-04 17:14:06.051678,True
+12,MED-012,Hydrocortisone Cream 1%,Dermatology,Tubes,10.0,10,2026-12-04 17:14:06.062189,True
+3,MED-003,Metformin 500mg,Antidiabetics,Strips,35.0,5,2026-12-04 17:14:06.037556,True
+14,MED-014,Multivitamin Drops 30ml,Vitamins & Supplements,Bottles,10.0,8,2026-12-04 17:14:06.066242,True
+7,MED-007,Omeprazole 20mg,Gastrointestinal,Capsules,30.0,5,2026-12-04 17:14:06.049174,True
+10,MED-010,Oral Rehydration Salts,Gastrointestinal,Sachets,45.0,4,2026-12-04 17:14:06.056689,True
+1,MED-001,Paracetamol 500mg,Analgesics,Strips,40.0,4,2026-12-04 17:14:06.027440,True
+13,MED-013,Povidone Iodine Solution 100ml,Antiseptics,Bottles,12.0,7,2026-12-04 17:14:06.064719,True
+11,MED-011,Salbutamol Inhaler,Respiratory,Inhalers,18.0,10,2026-12-04 17:14:06.059689,True
+9,MED-009,Vitamin C Chewable,Vitamins & Supplements,Bottles,15.0,7,2026-12-04 17:14:06.054684,True

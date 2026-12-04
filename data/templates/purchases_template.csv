@@ -1,0 +1,2 @@
+purchase_date,supplier_name,medicine_code,batch_number,expiry_date,quantity_purchased,unit_cost
+2026-11-25,MedLine Pharma Distributors,MED-001,PO-BATCH-901,2028-02-28,100,18.0

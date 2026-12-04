@@ -1,0 +1,53 @@
+batch_id,medicine_id,medicine_code,medicine_name,category,unit,supplier_id,supplier_name,batch_number,purchase_date,expiry_date,days_remaining,quantity_received,quantity_on_hand,unit_cost,stock_value,is_usable,batch_status,is_demo
+47,13,MED-013,Povidone Iodine Solution 100ml,Antiseptics,Bottles,2,Apex Healthcare Supply,DEMO-MED-013-EXP-OLD,2026-05-26,2026-11-22,-12,18.0,18.0,32.0,576.0,False,Expired,True
+50,14,MED-014,Multivitamin Drops 30ml,Vitamins & Supplements,Bottles,3,Surya Generic Wholesalers,DEMO-MED-014-EXP-DROP,2026-06-02,2026-11-29,-5,14.0,14.0,44.0,616.0,False,Expired,True
+45,12,MED-012,Hydrocortisone Cream 1%,Dermatology,Tubes,3,Surya Generic Wholesalers,DEMO-MED-012-SLOW-EXP,2026-07-05,2027-01-01,28,95.0,95.0,36.0,3420.0,True,Approaching Expiry,True
+40,8,MED-008,Cough Relief Syrup 100ml,Respiratory,Bottles,2,Apex Healthcare Supply,DEMO-MED-008-NEAR-EXP,2026-07-22,2027-01-18,45,190.0,190.0,48.0,9120.0,True,Approaching Expiry,True
+48,13,MED-013,Povidone Iodine Solution 100ml,Antiseptics,Bottles,2,Apex Healthcare Supply,DEMO-MED-013-MED-EXP,2026-07-27,2027-01-23,50,52.0,52.0,32.0,1664.0,True,Approaching Expiry,True
+7,4,MED-004,Amlodipine 5mg,Antihypertensives,Strips,2,Apex Healthcare Supply,DEMO-MED-004-H1,2026-05-28,2027-03-04,90,434.0,0.0,16.0,0.0,False,Depleted,True
+3,2,MED-002,Amoxicillin 500mg,Antibiotics,Strips,1,MedLine Pharma Distributors,DEMO-MED-002-H1,2026-05-28,2027-03-04,90,400.0,0.0,42.0,0.0,False,Depleted,True
+9,5,MED-005,Azithromycin 500mg,Antibiotics,Strips,2,Apex Healthcare Supply,DEMO-MED-005-H1,2026-05-28,2027-03-04,90,417.0,0.0,55.0,0.0,False,Depleted,True
+11,6,MED-006,Cetirizine 10mg,Antihistamines,Strips,1,MedLine Pharma Distributors,DEMO-MED-006-H1,2026-05-28,2027-03-04,90,378.0,0.0,12.0,0.0,False,Depleted,True
+15,8,MED-008,Cough Relief Syrup 100ml,Respiratory,Bottles,2,Apex Healthcare Supply,DEMO-MED-008-H1,2026-05-28,2027-03-04,90,379.0,0.0,48.0,0.0,False,Depleted,True
+23,12,MED-012,Hydrocortisone Cream 1%,Dermatology,Tubes,3,Surya Generic Wholesalers,DEMO-MED-012-H1,2026-05-28,2027-03-04,90,56.0,0.0,36.0,0.0,False,Depleted,True
+5,3,MED-003,Metformin 500mg,Antidiabetics,Strips,2,Apex Healthcare Supply,DEMO-MED-003-H1,2026-05-28,2027-03-04,90,596.0,0.0,18.0,0.0,False,Depleted,True
+27,14,MED-014,Multivitamin Drops 30ml,Vitamins & Supplements,Bottles,3,Surya Generic Wholesalers,DEMO-MED-014-H1,2026-05-28,2027-03-04,90,77.0,0.0,44.0,0.0,False,Depleted,True
+13,7,MED-007,Omeprazole 20mg,Gastrointestinal,Capsules,1,MedLine Pharma Distributors,DEMO-MED-007-H1,2026-05-28,2027-03-04,90,436.0,0.0,22.0,0.0,False,Depleted,True
+19,10,MED-010,Oral Rehydration Salts,Gastrointestinal,Sachets,1,MedLine Pharma Distributors,DEMO-MED-010-H1,2026-05-28,2027-03-04,90,612.0,0.0,11.0,0.0,False,Depleted,True
+1,1,MED-001,Paracetamol 500mg,Analgesics,Strips,1,MedLine Pharma Distributors,DEMO-MED-001-H1,2026-05-28,2027-03-04,90,724.0,0.0,14.0,0.0,False,Depleted,True
+25,13,MED-013,Povidone Iodine Solution 100ml,Antiseptics,Bottles,2,Apex Healthcare Supply,DEMO-MED-013-H1,2026-05-28,2027-03-04,90,53.0,0.0,32.0,0.0,False,Depleted,True
+21,11,MED-011,Salbutamol Inhaler,Respiratory,Inhalers,3,Surya Generic Wholesalers,DEMO-MED-011-H1,2026-05-28,2027-03-04,90,339.0,0.0,95.0,0.0,False,Depleted,True
+17,9,MED-009,Vitamin C Chewable,Vitamins & Supplements,Bottles,3,Surya Generic Wholesalers,DEMO-MED-009-H1,2026-05-28,2027-03-04,90,232.0,0.0,65.0,0.0,False,Depleted,True
+8,4,MED-004,Amlodipine 5mg,Antihypertensives,Strips,2,Apex Healthcare Supply,DEMO-MED-004-H2,2026-09-05,2027-05-03,150,354.0,0.0,16.0,0.0,False,Depleted,True
+4,2,MED-002,Amoxicillin 500mg,Antibiotics,Strips,1,MedLine Pharma Distributors,DEMO-MED-002-H2,2026-09-05,2027-05-03,150,327.0,0.0,42.0,0.0,False,Depleted,True
+32,2,MED-002,Amoxicillin 500mg,Antibiotics,Strips,1,MedLine Pharma Distributors,DEMO-MED-002-CURRENT-A,2026-11-04,2027-05-03,150,80.0,80.0,42.0,3360.0,True,Active,True
+10,5,MED-005,Azithromycin 500mg,Antibiotics,Strips,2,Apex Healthcare Supply,DEMO-MED-005-H2,2026-09-05,2027-05-03,150,341.0,0.0,55.0,0.0,False,Depleted,True
+12,6,MED-006,Cetirizine 10mg,Antihistamines,Strips,1,MedLine Pharma Distributors,DEMO-MED-006-H2,2026-09-05,2027-05-03,150,308.0,0.0,12.0,0.0,False,Depleted,True
+16,8,MED-008,Cough Relief Syrup 100ml,Respiratory,Bottles,2,Apex Healthcare Supply,DEMO-MED-008-H2,2026-09-05,2027-05-03,150,310.0,0.0,48.0,0.0,False,Depleted,True
+24,12,MED-012,Hydrocortisone Cream 1%,Dermatology,Tubes,3,Surya Generic Wholesalers,DEMO-MED-012-H2,2026-09-05,2027-05-03,150,44.0,0.0,36.0,0.0,False,Depleted,True
+6,3,MED-003,Metformin 500mg,Antidiabetics,Strips,2,Apex Healthcare Supply,DEMO-MED-003-H2,2026-09-05,2027-05-03,150,487.0,0.0,18.0,0.0,False,Depleted,True
+28,14,MED-014,Multivitamin Drops 30ml,Vitamins & Supplements,Bottles,3,Surya Generic Wholesalers,DEMO-MED-014-H2,2026-09-05,2027-05-03,150,62.0,0.0,44.0,0.0,False,Depleted,True
+14,7,MED-007,Omeprazole 20mg,Gastrointestinal,Capsules,1,MedLine Pharma Distributors,DEMO-MED-007-H2,2026-09-05,2027-05-03,150,356.0,0.0,22.0,0.0,False,Depleted,True
+20,10,MED-010,Oral Rehydration Salts,Gastrointestinal,Sachets,1,MedLine Pharma Distributors,DEMO-MED-010-H2,2026-09-05,2027-05-03,150,499.0,0.0,11.0,0.0,False,Depleted,True
+2,1,MED-001,Paracetamol 500mg,Analgesics,Strips,1,MedLine Pharma Distributors,DEMO-MED-001-H2,2026-09-05,2027-05-03,150,591.0,0.0,14.0,0.0,False,Depleted,True
+26,13,MED-013,Povidone Iodine Solution 100ml,Antiseptics,Bottles,2,Apex Healthcare Supply,DEMO-MED-013-H2,2026-09-05,2027-05-03,150,43.0,0.0,32.0,0.0,False,Depleted,True
+22,11,MED-011,Salbutamol Inhaler,Respiratory,Inhalers,3,Surya Generic Wholesalers,DEMO-MED-011-H2,2026-09-05,2027-05-03,150,276.0,0.0,95.0,0.0,False,Depleted,True
+18,9,MED-009,Vitamin C Chewable,Vitamins & Supplements,Bottles,3,Surya Generic Wholesalers,DEMO-MED-009-H2,2026-09-05,2027-05-03,150,188.0,0.0,65.0,0.0,False,Depleted,True
+29,15,MED-015,Calcium + D3 Tablets,Vitamins & Supplements,Strips,2,Apex Healthcare Supply,DEMO-MED-015-H1,2026-11-18,2027-06-02,180,16.0,0.0,38.0,0.0,False,Depleted,True
+34,3,MED-003,Metformin 500mg,Antidiabetics,Strips,2,Apex Healthcare Supply,DEMO-MED-003-CURRENT-A,2026-11-22,2027-06-02,180,120.0,120.0,18.0,2160.0,True,Active,True
+43,10,MED-010,Oral Rehydration Salts,Gastrointestinal,Sachets,1,MedLine Pharma Distributors,DEMO-MED-010-LOW-STK,2026-11-22,2027-06-02,180,22.0,22.0,11.0,242.0,True,Active,True
+37,5,MED-005,Azithromycin 500mg,Antibiotics,Strips,2,Apex Healthcare Supply,DEMO-MED-005-CURRENT-A,2026-11-22,2027-06-12,190,90.0,90.0,55.0,4950.0,True,Active,True
+39,7,MED-007,Omeprazole 20mg,Gastrointestinal,Capsules,1,MedLine Pharma Distributors,DEMO-MED-007-CURRENT-A,2026-11-22,2027-06-22,200,110.0,110.0,22.0,2420.0,True,Active,True
+51,14,MED-014,Multivitamin Drops 30ml,Vitamins & Supplements,Bottles,3,Surya Generic Wholesalers,DEMO-MED-014-ACTIVE-DROP,2026-11-22,2027-07-02,210,45.0,45.0,44.0,1980.0,True,Active,True
+30,1,MED-001,Paracetamol 500mg,Analgesics,Strips,1,MedLine Pharma Distributors,DEMO-MED-001-CURRENT-A,2026-11-22,2027-07-02,210,140.0,140.0,14.0,1960.0,True,Active,True
+36,4,MED-004,Amlodipine 5mg,Antihypertensives,Strips,2,Apex Healthcare Supply,DEMO-MED-004-CURRENT-A,2026-11-22,2027-07-12,220,95.0,95.0,16.0,1520.0,True,Active,True
+44,11,MED-011,Salbutamol Inhaler,Respiratory,Inhalers,3,Surya Generic Wholesalers,DEMO-MED-011-RISK-STK,2026-11-22,2027-08-01,240,34.0,34.0,95.0,3230.0,True,Active,True
+38,6,MED-006,Cetirizine 10mg,Antihistamines,Strips,1,MedLine Pharma Distributors,DEMO-MED-006-CURRENT-A,2026-11-22,2027-08-21,260,90.0,90.0,12.0,1080.0,True,Active,True
+46,12,MED-012,Hydrocortisone Cream 1%,Dermatology,Tubes,3,Surya Generic Wholesalers,DEMO-MED-012-SLOW-B,2026-11-22,2027-08-21,260,40.0,40.0,36.0,1440.0,True,Active,True
+41,8,MED-008,Cough Relief Syrup 100ml,Respiratory,Bottles,2,Apex Healthcare Supply,DEMO-MED-008-FRESH-A,2026-11-22,2027-08-31,270,60.0,60.0,48.0,2880.0,True,Active,True
+42,9,MED-009,Vitamin C Chewable,Vitamins & Supplements,Bottles,3,Surya Generic Wholesalers,DEMO-MED-009-CURRENT-A,2026-11-22,2027-09-20,290,85.0,85.0,65.0,5525.0,True,Active,True
+49,13,MED-013,Povidone Iodine Solution 100ml,Antiseptics,Bottles,2,Apex Healthcare Supply,DEMO-MED-013-FRESH,2026-11-22,2027-09-30,300,30.0,30.0,32.0,960.0,True,Active,True
+33,2,MED-002,Amoxicillin 500mg,Antibiotics,Strips,1,MedLine Pharma Distributors,DEMO-MED-002-CURRENT-B,2026-11-22,2027-10-10,310,100.0,100.0,42.0,4200.0,True,Active,True
+52,15,MED-015,Calcium + D3 Tablets,Vitamins & Supplements,Strips,2,Apex Healthcare Supply,DEMO-MED-015-NEW-SKU,2026-11-22,2027-10-20,320,75.0,75.0,38.0,2850.0,True,Active,True
+35,3,MED-003,Metformin 500mg,Antidiabetics,Strips,2,Apex Healthcare Supply,DEMO-MED-003-CURRENT-B,2026-11-22,2027-11-09,340,140.0,140.0,18.0,2520.0,True,Active,True
+31,1,MED-001,Paracetamol 500mg,Analgesics,Strips,1,MedLine Pharma Distributors,DEMO-MED-001-CURRENT-B,2026-11-22,2027-11-29,360,180.0,180.0,14.0,2520.0,True,Active,True

@@ -1,0 +1,2 @@
+medicine_code,supplier_name,batch_number,purchase_date,expiry_date,quantity_received,quantity_on_hand,unit_cost
+MED-001,MedLine Pharma Distributors,BATCH-IMP-001,2026-10-15,2027-10-15,120,95,18.5
