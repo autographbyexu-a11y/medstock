@@ -293,11 +293,11 @@ pytest -v
 
 ## 20. Team Contributions
 
-Role assignments for Group **G411** (*Ankit Sengar, Bharat Kumar, Om Babu, Parth Ranjan Gaur, Shwetank*) are intentionally kept editable inside **Page 8: About the Project** (`reports/team_roles.json`) across the five project tracks:
-- **Member 1 - Data Engineer:** Dataset collection, Pandas preprocessing, database design, data quality.
-- **Member 2 - Data Analyst:** EDA, statistical reports, sales and expiry trends, visualizations.
-- **Member 3 - ML Developer:** Demand forecasting, model comparison, MAE and RMSE evaluation, forecast integration.
-- **Member 4 - Backend Developer:** Inventory logic, batch and stock operations, expiry and shortage alerts, database integration.
-- **Member 5 - Dashboard Developer:** Streamlit UI, dashboard and filters, reports, integration and testing.
+Role assignments for Group **G411** (editable via **Page 8: About the Project**, stored in `reports/team_roles.json`):
+- **Lead & Main Developer — Full-Stack Architecture & Backend (`Parth Ranjan Gaur`):** Overall system architecture, core service integration, FEFO database & inventory logic, expiry and shortage engines, deployment.
+- **Data Engineer (`Shwetank`):** Dataset generation, Pandas preprocessing, CSV/Excel ETL validation, data quality reporting.
+- **ML & Forecasting Developer (`Ankit Sengar`):** Daily demand time-series modeling, model comparison, MAE/RMSE evaluation, forecast integration.
+- **Data Analyst & Visualization Lead (`Bharat Kumar`):** Exploratory data analysis (EDA), sales & expiry trends, Plotly/Matplotlib visualizations.
+- **Frontend & QA Testing Developer (`Om Babu`):** Streamlit multi-page UI, filters, CSV/Excel reports, Pytest verification.
 #   m e d s t o c k  
  

@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 from typing import Dict
 
+import pandas as pd
 import streamlit as st
 
 from config import PROJECT_METADATA, REPORTS_DIR, TEAM_ROLE_DEFINITIONS
@@ -61,48 +62,64 @@ with c1:
         """
     )
 
+current_assignments = _load_role_assignments()
+role_lookup = {}
+for role in TEAM_ROLE_DEFINITIONS:
+    assigned_member = current_assignments.get(role["role_key"], "Unassigned")
+    if assigned_member != "Unassigned":
+        role_lookup[assigned_member] = role["slot_label"]
+
 with c2:
     st.subheader("Project Group Members (Group G411)")
     for idx, member in enumerate(PROJECT_METADATA["members"], start=1):
-        st.markdown(f"{idx}. **{member}**")
+        assigned_title = role_lookup.get(member, "")
+        suffix = f" — *{assigned_title}*" if assigned_title else ""
+        st.markdown(f"{idx}. **{member}**{suffix}")
 
 st.markdown("---")
 
-# Editable Team Contribution Matrix
-st.subheader("Team Contributions & Role Allocation (Editable)")
-st.caption(
-    "Assign team members to each technical role below. Role assignments are saved locally "
-    "and are never pre-assumed or hard-coded."
-)
+# Team Role Allocation Summary & Editable Matrix
+st.subheader("Team Contributions & Role Allocation")
+summary_rows = [
+    {
+        "Role / Position": role["slot_label"],
+        "Assigned Member": current_assignments.get(role["role_key"], "Unassigned"),
+        "Key Responsibilities": "; ".join(role["responsibilities"]),
+    }
+    for role in TEAM_ROLE_DEFINITIONS
+]
+st.dataframe(pd.DataFrame(summary_rows), width="stretch", hide_index=True)
 
-current_assignments = _load_role_assignments()
 student_options = ["Unassigned"] + list(PROJECT_METADATA["members"])
 
-with st.form("team_contributions_form"):
-    updated_assignments: Dict[str, str] = {}
-    for role in TEAM_ROLE_DEFINITIONS:
-        r1, r2 = st.columns([1.4, 1.0])
-        with r1:
-            st.markdown(f"**{role['slot_label']}**")
-            st.markdown("\n".join(f"- {item}" for item in role["responsibilities"]))
-        with r2:
-            cur_val = current_assignments.get(role["role_key"], "Unassigned")
-            idx = student_options.index(cur_val) if cur_val in student_options else 0
-            chosen = st.selectbox(
-                f"Assigned Member ({role['slot_label']})",
-                options=student_options,
-                index=idx,
-                key=f"role_sel_{role['role_key']}",
-            )
-            updated_assignments[role["role_key"]] = chosen
-        st.divider()
+with st.expander("Edit / Reassign Team Roles", expanded=False):
+    st.caption("Update role assignments below and save to `reports/team_roles.json`.")
+    with st.form("team_contributions_form"):
+        updated_assignments: Dict[str, str] = {}
+        for role in TEAM_ROLE_DEFINITIONS:
+            r1, r2 = st.columns([1.4, 1.0])
+            with r1:
+                st.markdown(f"**{role['slot_label']}**")
+                st.markdown("\n".join(f"- {item}" for item in role["responsibilities"]))
+            with r2:
+                cur_val = current_assignments.get(role["role_key"], "Unassigned")
+                idx = student_options.index(cur_val) if cur_val in student_options else 0
+                chosen = st.selectbox(
+                    f"Assigned Member ({role['slot_label']})",
+                    options=student_options,
+                    index=idx,
+                    key=f"role_sel_{role['role_key']}",
+                )
+                updated_assignments[role["role_key"]] = chosen
+            st.divider()
 
-    if st.form_submit_button("Save Team Role Assignments", type="primary"):
-        try:
-            _save_role_assignments(updated_assignments)
-            st.success("Team contribution assignments saved.")
-        except OSError as exc:
-            st.error(f"Could not save team role assignments: {exc}")
+        if st.form_submit_button("Save Team Role Assignments", type="primary"):
+            try:
+                _save_role_assignments(updated_assignments)
+                st.success("Team contribution assignments saved.")
+                st.rerun()
+            except OSError as exc:
+                st.error(f"Could not save team role assignments: {exc}")
 
 st.markdown("---")
 
